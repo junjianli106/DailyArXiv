@@ -1,5 +1,5 @@
 ---
-title: Latest 20 Papers - November 30, 2026
+title: Latest 20 Papers - December 01, 2026
 labels: documentation
 ---
 **Please check the [Github](https://github.com/zezhishao/MTS_Daily_ArXiv) page for a better reading experience and more papers.**
@@ -7,6 +7,9 @@ labels: documentation
 ## whole slide image
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[CRMSurv: Learning Compact and Risk-discriminative Representations for Multimodal Cancer Survival Analysis](https://arxiv.org/abs/2611.35717v1)** | 2026-11-26 |  |
+| **[Benchmarking Vision-Language Models for Automated Pathology Diagnosis and Report Generation](https://arxiv.org/abs/2609.00866v2)** | 2026-11-26 |  |
+| **[Cross-Scale Latent Predictive Pretraining for Whole-Slide Images](https://arxiv.org/abs/2611.35136v1)** | 2026-11-25 | 31 pages |
 | **[Rank Before You Encode: Reading a Few Percent of a Whole-Slide Image](https://arxiv.org/abs/2611.34523v1)** | 2026-11-25 | CVPR 2027 submission |
 | **[BayesPath: Reliability-Aware Bayesian Reasoning for Whole-Slide Pathology Agents](https://arxiv.org/abs/2611.33935v1)** | 2026-11-25 |  |
 | **[Towards progressive whole-slide image analysis with multi-scale pyramidal network, a pathologist inspired approach](https://arxiv.org/abs/2602.01951v3)** | 2026-11-24 |  |
@@ -24,13 +27,13 @@ labels: documentation
 | **[Beyond Fidelity: Evaluating Synthetic Medical Imaging Data](https://arxiv.org/abs/2611.28154v1)** | 2026-11-19 | 14 pages |
 | **[Multi-institutional grading of Barrett's esophagus dysplasia without stain normalization using a pathology foundation model and multiple instance learning](https://arxiv.org/abs/2611.26562v1)** | 2026-11-19 |  |
 | **[OpenTME: An Open Dataset of AI-powered H&E Tumor Microenvironment Profiles from TCGA](https://arxiv.org/abs/2604.12075v2)** | 2026-11-19 |  |
-| **[When Foundation Models Disagree: Representational Heterogeneity for Calibrated Uncertainty in Whole-Slide Image Classification](https://arxiv.org/abs/2611.26159v1)** | 2026-11-19 | <details><summary>accep...</summary><p>accepted by IEEE BIBM 2026</p></details> |
-| **[LoC-Path: Learning to Compress for Pathology Multimodal Large Language Models](https://arxiv.org/abs/2512.05391v4)** | 2026-11-19 | <details><summary>Accep...</summary><p>Accepted to WACV 2027. Code: https://github.com/WinstonHuTiger/loc_path</p></details> |
-| **[SCOUT: Risk-Guided Foundation-Model Escalation for Robust Tissue Detection in Whole-Slide Images](https://arxiv.org/abs/2611.24366v1)** | 2026-11-18 |  |
 
 ## whole slide images
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[CRMSurv: Learning Compact and Risk-discriminative Representations for Multimodal Cancer Survival Analysis](https://arxiv.org/abs/2611.35717v1)** | 2026-11-26 |  |
+| **[Benchmarking Vision-Language Models for Automated Pathology Diagnosis and Report Generation](https://arxiv.org/abs/2609.00866v2)** | 2026-11-26 |  |
+| **[Cross-Scale Latent Predictive Pretraining for Whole-Slide Images](https://arxiv.org/abs/2611.35136v1)** | 2026-11-25 | 31 pages |
 | **[Rank Before You Encode: Reading a Few Percent of a Whole-Slide Image](https://arxiv.org/abs/2611.34523v1)** | 2026-11-25 | CVPR 2027 submission |
 | **[BayesPath: Reliability-Aware Bayesian Reasoning for Whole-Slide Pathology Agents](https://arxiv.org/abs/2611.33935v1)** | 2026-11-25 |  |
 | **[Towards progressive whole-slide image analysis with multi-scale pyramidal network, a pathologist inspired approach](https://arxiv.org/abs/2602.01951v3)** | 2026-11-24 |  |
@@ -48,13 +51,13 @@ labels: documentation
 | **[Beyond Fidelity: Evaluating Synthetic Medical Imaging Data](https://arxiv.org/abs/2611.28154v1)** | 2026-11-19 | 14 pages |
 | **[Multi-institutional grading of Barrett's esophagus dysplasia without stain normalization using a pathology foundation model and multiple instance learning](https://arxiv.org/abs/2611.26562v1)** | 2026-11-19 |  |
 | **[OpenTME: An Open Dataset of AI-powered H&E Tumor Microenvironment Profiles from TCGA](https://arxiv.org/abs/2604.12075v2)** | 2026-11-19 |  |
-| **[When Foundation Models Disagree: Representational Heterogeneity for Calibrated Uncertainty in Whole-Slide Image Classification](https://arxiv.org/abs/2611.26159v1)** | 2026-11-19 | <details><summary>accep...</summary><p>accepted by IEEE BIBM 2026</p></details> |
-| **[LoC-Path: Learning to Compress for Pathology Multimodal Large Language Models](https://arxiv.org/abs/2512.05391v4)** | 2026-11-19 | <details><summary>Accep...</summary><p>Accepted to WACV 2027. Code: https://github.com/WinstonHuTiger/loc_path</p></details> |
-| **[SCOUT: Risk-Guided Foundation-Model Escalation for Robust Tissue Detection in Whole-Slide Images](https://arxiv.org/abs/2611.24366v1)** | 2026-11-18 |  |
 
 ## pathology
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Staged Contrastive Pretraining of Heterogeneous Pathology Cohorts: Aligning H&E with IHC, Transcriptomics, and Proteomics](https://arxiv.org/abs/2611.37768v1)** | 2026-11-27 |  |
+| **[Distilling Pathology Foundation Models for Mitotic Figure Classification: The Loss and Recovery of Scanner Robustness](https://arxiv.org/abs/2611.37085v1)** | 2026-11-27 | <details><summary>26 pa...</summary><p>26 pages, 4 figures. Code, per-cell results and pre-registration protocols: https://github.com/AaronG211/scanner-robust-distillation</p></details> |
+| **[Benchmarking Vision-Language Models for Automated Pathology Diagnosis and Report Generation](https://arxiv.org/abs/2609.00866v2)** | 2026-11-26 |  |
 | **[A gene informed benchmark for BioScoring of pathology foundation models](https://arxiv.org/abs/2611.34930v1)** | 2026-11-25 | 32 pages, 18 figures |
 | **[Tempering and few-shot calibration of pathology foundation models improve digital biomarker reproducibility across slide scanners](https://arxiv.org/abs/2611.31536v1)** | 2026-11-23 |  |
 | **[PathStream: Towards Streaming Diagnostic Copilots for Whole-Slide Pathology](https://arxiv.org/abs/2611.30167v1)** | 2026-11-23 |  |
@@ -72,13 +75,12 @@ labels: documentation
 | **[Unlocking Fine-Grained Cell Representations via Soft-Interior Rim Dense-Grid Pooling in Pathology Foundation Models](https://arxiv.org/abs/2611.19325v1)** | 2026-11-14 |  |
 | **[Morphology-Aware Implicit Super-Resolution Network for Pathological Images](https://arxiv.org/abs/2608.03664v2)** | 2026-11-11 |  |
 | **[CaseScope: A Multi-Field Benchmark for Case-Level Pathology Diagnosis with Multimodal LLMs](https://arxiv.org/abs/2611.15325v1)** | 2026-11-11 |  |
-| **[Do Pathology Foundation Models Encode Disease Progression? A Pseudotime Analysis of Visual Representations](https://arxiv.org/abs/2601.21334v2)** | 2026-11-10 | <details><summary>30 pa...</summary><p>30 pages, 21 figures, 6 tables. Appendix included. NeurIPS Main Track 2026</p></details> |
-| **[PathXAI: Evidence-guided structured pathology reporting by transferable tissue segmentation](https://arxiv.org/abs/2611.09117v3)** | 2026-11-10 | <details><summary>More ...</summary><p>More experimental results will be added in the future version</p></details> |
-| **[Towards Scalable Diagnostic-Driven Whole-Slide Image Retrieval for Pathology Archives](https://arxiv.org/abs/2611.07935v2)** | 2026-11-10 |  |
 
 ## Multiple Instance Learning
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Symb-xMIL: Symbolic Explanations for Multiple Instance Learning in Digital Pathology](https://arxiv.org/abs/2606.06224v3)** | 2026-11-27 | <details><summary>26 pa...</summary><p>26 pages, 18 figures. Accepted at the 40th Conference on Neural Information Processing Systems (NeurIPS 2026)</p></details> |
+| **[Benchmarking Vision-Language Models for Automated Pathology Diagnosis and Report Generation](https://arxiv.org/abs/2609.00866v2)** | 2026-11-26 |  |
 | **[Towards progressive whole-slide image analysis with multi-scale pyramidal network, a pathologist inspired approach](https://arxiv.org/abs/2602.01951v3)** | 2026-11-24 |  |
 | **[Reliable and grounded reporting of any computed tomography scan with FORA](https://arxiv.org/abs/2611.32823v1)** | 2026-11-24 | <details><summary>58 pa...</summary><p>58 pages, 5 figures, 7 Extended Data figures, 17 Supplementary figures. Code and models: https://github.com/forithmus/FORA</p></details> |
 | **[Glioma IDH Classification via CVAE: Synthetic Augmentation, Generative Classification, and MIL for Raman Biopsies](https://arxiv.org/abs/2607.10196v2)** | 2026-11-24 |  |
@@ -97,12 +99,11 @@ labels: documentation
 | **[Toward an Optimal Configuration for Tree Species Classification from Bark Images: A Leakage-Safe Ablation Study](https://arxiv.org/abs/2611.05680v2)** | 2026-11-14 | <details><summary>21 pa...</summary><p>21 pages, 4 figures, 12 tables. v2: adds a matched image-level split experiment quantifying same-trunk leakage, and evaluation-only aggregation baselines (soft voting, uniform attention); per-patch accuracies are now reported on test folds (v1 reported best Stage-1 validation accuracy); expanded related work</p></details> |
 | **[Predicting Ethanol Drinking Status from Nonhuman Primate Liver Histology: A Proof of Concept for Parameter-efficient Fine-tuning in Few-Shot Vision-Language Modeling](https://arxiv.org/abs/2611.17105v1)** | 2026-11-12 | <details><summary>3 pag...</summary><p>3 pages, 2 figures. Accepted for publication in the proceedings of IEEE BIBM 2026. The code is publicly available: https://github.com/Advanced-Vision-and-Learning-Lab/ALD_VLM</p></details> |
 | **[Towards Democratising Low-Data Medical Image Classification: CPU-Trainable ZACH-ViT and Its Geometric Variants](https://arxiv.org/abs/2611.16608v1)** | 2026-11-12 | 17 pages, 4 figures |
-| **[Less Supervision, Better Generalization: Weakly Supervised Fake Region Localization in Diffusion-Edited Images](https://arxiv.org/abs/2609.36882v3)** | 2026-11-07 | <details><summary>Accep...</summary><p>Accepted to NeurIPS 2026</p></details> |
-| **[Health-System-Wide Mapping of Demographic Information in Routine Clinical Histopathology](https://arxiv.org/abs/2611.09851v1)** | 2026-11-06 | <details><summary>35 pa...</summary><p>35 pages, 4 main figures, 2 supplementary figures, and 10 supplementary tables. Interactive Results Atlas and Hypothesis Explorer accompany the manuscript</p></details> |
 
 ## pathology reports
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Benchmarking Vision-Language Models for Automated Pathology Diagnosis and Report Generation](https://arxiv.org/abs/2609.00866v2)** | 2026-11-26 |  |
 | **[CLASP: Deciding Structure and Claims Before Decoding for Whole-Slide Pathology Report Generation](https://arxiv.org/abs/2611.28576v1)** | 2026-11-21 |  |
 | **[One state, many questions: Opsis gives a frontier model typed eyes for pathology](https://arxiv.org/abs/2611.27102v1)** | 2026-11-20 | <details><summary>28 pa...</summary><p>28 pages, 10 figures, 12 tables. Code and data: https://github.com/gezhixuan/opsis</p></details> |
 | **[Can decision models extract clinical data from cancer pathology reports? An evaluation of accuracy, calibration, and failure modes](https://arxiv.org/abs/2611.20129v1)** | 2026-11-15 | 22 pages, 7 figures |
@@ -114,7 +115,6 @@ labels: documentation
 | **[MACBT: A Multi-Agent Cognitive Behavioral Therapy Decision Support System with Longitudinal Memory](https://arxiv.org/abs/2609.30939v1)** | 2026-09-25 |  |
 | **[Toward AI-Assisted Poultry Coccidiosis Diagnosis: Evaluating Gemini and BiomedParse on Eimeria Microscopy Images](https://arxiv.org/abs/2609.31679v1)** | 2026-09-16 | <details><summary>5 pag...</summary><p>5 pages, 3 figures, 3 tables, accepted at IEEE International Conference on Sustainability, Innovation and Technology (ICSIT 2026)</p></details> |
 | **[Semantic Context-aware mOdality fUsion Transformer (SCOUT): A Context-Aware Multimodal Transformer for Concept-Grounded Pathology Report Generation](https://arxiv.org/abs/2605.01144v2)** | 2026-09-04 |  |
-| **[Benchmarking Vision-Language Models for Automated Pathology Diagnosis and Report Generation](https://arxiv.org/abs/2609.00866v1)** | 2026-09-01 |  |
 | **[An end-to-end-trained vision-language model for native-language prostate pathology report generation](https://arxiv.org/abs/2608.23143v1)** | 2026-08-24 |  |
 | **[Decomposing Whole Slide Image Report Generation with Graph-Constrained Multiple Instance Learning Workflows](https://arxiv.org/abs/2608.15353v1)** | 2026-08-15 | <details><summary>Accep...</summary><p>Accepted at the MICCAI 2026 REG Challenge</p></details> |
 | **[Simple Token-Efficient Vision-Language Model for Case-level Pathology Synoptic Report Generation](https://arxiv.org/abs/2605.30716v2)** | 2026-08-07 | <details><summary>DeLTA...</summary><p>DeLTA 2026 Conference Best Paper Award</p></details> |
@@ -127,11 +127,11 @@ labels: documentation
 ## Pathology Report Generation
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Benchmarking Vision-Language Models for Automated Pathology Diagnosis and Report Generation](https://arxiv.org/abs/2609.00866v2)** | 2026-11-26 |  |
 | **[CLASP: Deciding Structure and Claims Before Decoding for Whole-Slide Pathology Report Generation](https://arxiv.org/abs/2611.28576v1)** | 2026-11-21 |  |
 | **[PathKGen: Pathology Knowledge Assisted MLLM for Explainable Histopathology](https://arxiv.org/abs/2610.33691v1)** | 2026-10-24 | <details><summary>Accep...</summary><p>Accepted to the WACV 2027. Source code is available at https://github.com/nadunnr/PathKGen</p></details> |
 | **[Toward AI-Assisted Poultry Coccidiosis Diagnosis: Evaluating Gemini and BiomedParse on Eimeria Microscopy Images](https://arxiv.org/abs/2609.31679v1)** | 2026-09-16 | <details><summary>5 pag...</summary><p>5 pages, 3 figures, 3 tables, accepted at IEEE International Conference on Sustainability, Innovation and Technology (ICSIT 2026)</p></details> |
 | **[Semantic Context-aware mOdality fUsion Transformer (SCOUT): A Context-Aware Multimodal Transformer for Concept-Grounded Pathology Report Generation](https://arxiv.org/abs/2605.01144v2)** | 2026-09-04 |  |
-| **[Benchmarking Vision-Language Models for Automated Pathology Diagnosis and Report Generation](https://arxiv.org/abs/2609.00866v1)** | 2026-09-01 |  |
 | **[An end-to-end-trained vision-language model for native-language prostate pathology report generation](https://arxiv.org/abs/2608.23143v1)** | 2026-08-24 |  |
 | **[Simple Token-Efficient Vision-Language Model for Case-level Pathology Synoptic Report Generation](https://arxiv.org/abs/2605.30716v2)** | 2026-08-07 | <details><summary>DeLTA...</summary><p>DeLTA 2026 Conference Best Paper Award</p></details> |
 | **[PathReportEval: A Systematic Benchmark for Pathology Report Generation](https://arxiv.org/abs/2607.18448v1)** | 2026-07-20 |  |
