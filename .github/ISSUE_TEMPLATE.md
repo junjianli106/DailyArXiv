@@ -1,5 +1,5 @@
 ---
-title: Latest 20 Papers - December 03, 2026
+title: Latest 20 Papers - December 05, 2026
 labels: documentation
 ---
 **Please check the [Github](https://github.com/zezhishao/MTS_Daily_ArXiv) page for a better reading experience and more papers.**
@@ -7,6 +7,8 @@ labels: documentation
 ## whole slide image
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Biomedical Self-Supervised Learning using Sequential and Action-Conditioned Prediction: A Proof of Concept in Histopathology](https://arxiv.org/abs/2612.05651v1)** | 2026-12-03 | <details><summary>16 pa...</summary><p>16 pages, 4 figures, 2 tables. This version differs from the published proceedings paper only in layout and the added corresponding-author contact. Code is available at https://github.com/lischilpp/seq-jepa-dense</p></details> |
+| **[Learning Along the Way: Student-State Supervision for Interactive Gigapixel Pathology Image Reasoning](https://arxiv.org/abs/2612.05599v1)** | 2026-12-03 |  |
 | **[DUET: A Dual Horizon Pipeline for Uncertainty-Aware Tumor Segmentation](https://arxiv.org/abs/2612.02849v1)** | 2026-12-01 | <details><summary>18 pa...</summary><p>18 pages including supplementary material, 5 figures, 9 tables. Code: https://github.com/TMC-ComputationalPathology/DUET-TumorSeg</p></details> |
 | **[DCMIL: Progressive Representation Learning of Whole Slide Images for Cancer Prognosis Analysis](https://arxiv.org/abs/2510.14403v3)** | 2026-12-01 |  |
 | **[BlurQuery: Blur in Physical Pixels as an Acquisition Test for Vision Models](https://arxiv.org/abs/2612.00451v1)** | 2026-11-30 |  |
@@ -25,12 +27,12 @@ labels: documentation
 | **[A Search Worth a Billion Pixels: Explaining Gigapixel Classifiers](https://arxiv.org/abs/2611.30578v1)** | 2026-11-23 |  |
 | **[PathStream: Towards Streaming Diagnostic Copilots for Whole-Slide Pathology](https://arxiv.org/abs/2611.30167v1)** | 2026-11-23 |  |
 | **[A Multi-Criteria Evaluation of Color Normalization Methods in Histopathology: Nuclei Preservation, Artifact Sensitivity, Background Fidelity, and Downstream Performanc](https://arxiv.org/abs/2611.29348v1)** | 2026-11-22 | <details><summary>Submi...</summary><p>Submitted to Medical Image Analysis</p></details> |
-| **[Can an Agent Trust Its Own Zoom? Cross-Magnification Provenance Verification for Whole-Slide Images](https://arxiv.org/abs/2611.29150v1)** | 2026-11-22 |  |
-| **[JevNavAgent: A Single-Forward Visual Navigation Agent with Trajectory-Level RL for Gigapixel Pathology](https://arxiv.org/abs/2611.28766v1)** | 2026-11-21 |  |
 
 ## whole slide images
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Biomedical Self-Supervised Learning using Sequential and Action-Conditioned Prediction: A Proof of Concept in Histopathology](https://arxiv.org/abs/2612.05651v1)** | 2026-12-03 | <details><summary>16 pa...</summary><p>16 pages, 4 figures, 2 tables. This version differs from the published proceedings paper only in layout and the added corresponding-author contact. Code is available at https://github.com/lischilpp/seq-jepa-dense</p></details> |
+| **[Learning Along the Way: Student-State Supervision for Interactive Gigapixel Pathology Image Reasoning](https://arxiv.org/abs/2612.05599v1)** | 2026-12-03 |  |
 | **[DUET: A Dual Horizon Pipeline for Uncertainty-Aware Tumor Segmentation](https://arxiv.org/abs/2612.02849v1)** | 2026-12-01 | <details><summary>18 pa...</summary><p>18 pages including supplementary material, 5 figures, 9 tables. Code: https://github.com/TMC-ComputationalPathology/DUET-TumorSeg</p></details> |
 | **[DCMIL: Progressive Representation Learning of Whole Slide Images for Cancer Prognosis Analysis](https://arxiv.org/abs/2510.14403v3)** | 2026-12-01 |  |
 | **[BlurQuery: Blur in Physical Pixels as an Acquisition Test for Vision Models](https://arxiv.org/abs/2612.00451v1)** | 2026-11-30 |  |
@@ -49,12 +51,12 @@ labels: documentation
 | **[A Search Worth a Billion Pixels: Explaining Gigapixel Classifiers](https://arxiv.org/abs/2611.30578v1)** | 2026-11-23 |  |
 | **[PathStream: Towards Streaming Diagnostic Copilots for Whole-Slide Pathology](https://arxiv.org/abs/2611.30167v1)** | 2026-11-23 |  |
 | **[A Multi-Criteria Evaluation of Color Normalization Methods in Histopathology: Nuclei Preservation, Artifact Sensitivity, Background Fidelity, and Downstream Performanc](https://arxiv.org/abs/2611.29348v1)** | 2026-11-22 | <details><summary>Submi...</summary><p>Submitted to Medical Image Analysis</p></details> |
-| **[Can an Agent Trust Its Own Zoom? Cross-Magnification Provenance Verification for Whole-Slide Images](https://arxiv.org/abs/2611.29150v1)** | 2026-11-22 |  |
-| **[JevNavAgent: A Single-Forward Visual Navigation Agent with Trajectory-Level RL for Gigapixel Pathology](https://arxiv.org/abs/2611.28766v1)** | 2026-11-21 |  |
 
 ## pathology
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Search Pathology Diagnosis for Automated Discovery](https://arxiv.org/abs/2612.05687v1)** | 2026-12-03 | <details><summary>Accep...</summary><p>Accepted at three NeurIPS 2026 workshops: Managing Agents that Manage Agents (oral), Interpreting Agent Behavior, and New in Machine Learning. Code: https://github.com/adsinspector</p></details> |
+| **[Non-small cell lung cancer segmentation in computational pathology based on rule-based synthetic training data](https://arxiv.org/abs/2612.05295v1)** | 2026-12-03 |  |
 | **[Towards Trustworthy Biological Alignment in TabPFN-Probed Pathology Foundation Models](https://arxiv.org/abs/2609.29523v2)** | 2026-12-01 | <details><summary>Accep...</summary><p>Accepted as a short paper at the CVPath Workshop, WACV 2027 (workshop title: Decodability Under Control: A Training-Free Audit of Molecular Signal in Pathology Foundation Models). Originated as a class project in ME 592 at Iowa State University. Project page: https://histopathology-eval.github.io/</p></details> |
 | **[Guessing or Looking? Visual Evidence Tracing and Anchoring for Whole-Slide Pathology VLMs](https://arxiv.org/abs/2611.39487v1)** | 2026-11-29 | <details><summary>28 pa...</summary><p>28 pages, 16 figures, 30 tables</p></details> |
 | **[Staged Contrastive Pretraining of Heterogeneous Pathology Cohorts: Aligning H&E with IHC, Transcriptomics, and Proteomics](https://arxiv.org/abs/2611.37768v1)** | 2026-11-27 |  |
@@ -73,12 +75,11 @@ labels: documentation
 | **[SlideJev: Order-Stable and Tissue-Grounded Jev Decisions for Whole-Slide Pathology](https://arxiv.org/abs/2611.22879v1)** | 2026-11-17 | <details><summary>10 pa...</summary><p>10 pages, 6 figures, 3 tables</p></details> |
 | **[PARAGraph: Pathology-Anatomy-Aware Hierarchical Graph for Diabetic Retinopathy Grading](https://arxiv.org/abs/2608.08368v2)** | 2026-11-17 | <details><summary>Accep...</summary><p>Accepted to BIBM 2026</p></details> |
 | **[Pathology Randomization for Synthetic Priors and Zero-Shot Detection](https://arxiv.org/abs/2611.21975v1)** | 2026-11-16 | <details><summary>25 pa...</summary><p>25 pages, 9 figures, 13 tables (8-page main text with appendices). Code: https://github.com/agr78/Pathology-Randomizer</p></details> |
-| **[Can decision models extract clinical data from cancer pathology reports? An evaluation of accuracy, calibration, and failure modes](https://arxiv.org/abs/2611.20129v1)** | 2026-11-15 | 22 pages, 7 figures |
-| **[CLARiTy: A Vision Transformer for Multi-Label Classification and Weakly-Supervised Localization of Chest X-ray Pathologies](https://arxiv.org/abs/2512.16700v3)** | 2026-11-15 | <details><summary>26 pa...</summary><p>26 pages, 13 figures, 20 tables</p></details> |
 
 ## Multiple Instance Learning
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Non-small cell lung cancer segmentation in computational pathology based on rule-based synthetic training data](https://arxiv.org/abs/2612.05295v1)** | 2026-12-03 |  |
 | **[Max-pooling Network Revisited: Analyzing the Role of Semantic Probability in Multiple Instance Learning for Hallucination Detection](https://arxiv.org/abs/2605.08863v4)** | 2026-11-30 |  |
 | **[PEAR-MIL: Prototype Evidence Aggregation and Retrieval Multi-Instance Learning for Whole Slide Image Classification](https://arxiv.org/abs/2611.40601v1)** | 2026-11-30 |  |
 | **[One Prior, Every Encoder: Distilling Where to Look into Histopathology MIL](https://arxiv.org/abs/2611.39859v1)** | 2026-11-29 | <details><summary>24 pa...</summary><p>24 pages, including supplementary material. Code and pretrained weights: https://github.com/juhyeon-ai/OnePrior</p></details> |
@@ -98,7 +99,6 @@ labels: documentation
 | **[Multi-institutional grading of Barrett's esophagus dysplasia without stain normalization using a pathology foundation model and multiple instance learning](https://arxiv.org/abs/2611.26562v1)** | 2026-11-19 |  |
 | **[Component-Adaptive and Lesion-Level Supervision for Improved Small Structure Segmentation in Brain MRI](https://arxiv.org/abs/2604.08015v5)** | 2026-11-18 | <details><summary>v05: ...</summary><p>v05: This version added results for baselines with CC-DiceCE loss</p></details> |
 | **[MI-Hyper: Generating Multiple Instance Models for Weight Space Transfer Learning in Histopathology via Mixed Tasks Pretrained HyperNetwork](https://arxiv.org/abs/2611.22968v1)** | 2026-11-17 |  |
-| **[When Do Histology Foundation Models Need Geometric Test-Time Augmentation?](https://arxiv.org/abs/2611.21565v1)** | 2026-11-16 | 17 pages, 5 figures |
 
 ## pathology reports
 | **Title** | **Date** | **Comment** |
