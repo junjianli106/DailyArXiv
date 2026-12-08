@@ -1,5 +1,5 @@
 ---
-title: Latest 20 Papers - December 08, 2026
+title: Latest 20 Papers - December 09, 2026
 labels: documentation
 ---
 **Please check the [Github](https://github.com/zezhishao/MTS_Daily_ArXiv) page for a better reading experience and more papers.**
@@ -7,6 +7,11 @@ labels: documentation
 ## whole slide image
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Hierarchical Multi-Scale Graph Learning with Knowledge-Guided Attention for Whole-Slide Image Survival Analysis](https://arxiv.org/abs/2602.23557v3)** | 2026-12-07 | <details><summary>Publi...</summary><p>Published in the 2026 IEEE 23rd International Symposium on Biomedical Imaging (ISBI)</p></details> |
+| **[Deep Learning for Cervical Cytology Screening: Methods, Algorithms, Challenges and Prospects](https://arxiv.org/abs/2611.01730v2)** | 2026-12-06 |  |
+| **[Accuracy on imbalanced whole-slide image benchmarks overstates the diagnostic ability of pathology vision-language models](https://arxiv.org/abs/2612.08448v1)** | 2026-12-05 |  |
+| **[TME-Context: Biologically Grounded Tumor Microenvironment Conditioning for Few-Shot Whole-Slide Image Classification](https://arxiv.org/abs/2612.08269v1)** | 2026-12-04 | 10 pages, 5 figures |
+| **[DNA Methylation-Component Regression for Tumor Lineage Classification from H&E Whole-Slide Images](https://arxiv.org/abs/2612.08239v1)** | 2026-12-04 | <details><summary>12 pa...</summary><p>12 pages, 3 figures, SPIE Medical Imaging Conference Proceedings</p></details> |
 | **[Language-driven quantification of tumor-infiltrating lymphocytes in breast cancer whole-slide images](https://arxiv.org/abs/2612.07604v1)** | 2026-12-04 |  |
 | **[Biomedical Self-Supervised Learning using Sequential and Action-Conditioned Prediction: A Proof of Concept in Histopathology](https://arxiv.org/abs/2612.05651v1)** | 2026-12-03 | <details><summary>16 pa...</summary><p>16 pages, 4 figures, 2 tables. This version differs from the published proceedings paper only in layout and the added corresponding-author contact. Code is available at https://github.com/lischilpp/seq-jepa-dense</p></details> |
 | **[Learning Along the Way: Student-State Supervision for Interactive Gigapixel Pathology Image Reasoning](https://arxiv.org/abs/2612.05599v1)** | 2026-12-03 |  |
@@ -22,15 +27,15 @@ labels: documentation
 | **[Benchmarking Vision-Language Models for Automated Pathology Diagnosis and Report Generation](https://arxiv.org/abs/2609.00866v2)** | 2026-11-26 |  |
 | **[Cross-Scale Latent Predictive Pretraining for Whole-Slide Images](https://arxiv.org/abs/2611.35136v1)** | 2026-11-25 | 31 pages |
 | **[Rank Before You Encode: Reading a Few Percent of a Whole-Slide Image](https://arxiv.org/abs/2611.34523v1)** | 2026-11-25 | CVPR 2027 submission |
-| **[BayesPath: Reliability-Aware Bayesian Reasoning for Whole-Slide Pathology Agents](https://arxiv.org/abs/2611.33935v1)** | 2026-11-25 |  |
-| **[Towards progressive whole-slide image analysis with multi-scale pyramidal network, a pathologist inspired approach](https://arxiv.org/abs/2602.01951v3)** | 2026-11-24 |  |
-| **[DARE: Dual-Level Adversarial Learning with Domain-Aware Regularization for Whole Slide Image Classification](https://arxiv.org/abs/2611.30589v1)** | 2026-11-23 | <details><summary>Accep...</summary><p>Accepted at NeurIPS 2026. 22 pages, 7 figures, including the appendix</p></details> |
-| **[A Search Worth a Billion Pixels: Explaining Gigapixel Classifiers](https://arxiv.org/abs/2611.30578v1)** | 2026-11-23 |  |
-| **[PathStream: Towards Streaming Diagnostic Copilots for Whole-Slide Pathology](https://arxiv.org/abs/2611.30167v1)** | 2026-11-23 |  |
 
 ## whole slide images
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Hierarchical Multi-Scale Graph Learning with Knowledge-Guided Attention for Whole-Slide Image Survival Analysis](https://arxiv.org/abs/2602.23557v3)** | 2026-12-07 | <details><summary>Publi...</summary><p>Published in the 2026 IEEE 23rd International Symposium on Biomedical Imaging (ISBI)</p></details> |
+| **[Deep Learning for Cervical Cytology Screening: Methods, Algorithms, Challenges and Prospects](https://arxiv.org/abs/2611.01730v2)** | 2026-12-06 |  |
+| **[Accuracy on imbalanced whole-slide image benchmarks overstates the diagnostic ability of pathology vision-language models](https://arxiv.org/abs/2612.08448v1)** | 2026-12-05 |  |
+| **[TME-Context: Biologically Grounded Tumor Microenvironment Conditioning for Few-Shot Whole-Slide Image Classification](https://arxiv.org/abs/2612.08269v1)** | 2026-12-04 | 10 pages, 5 figures |
+| **[DNA Methylation-Component Regression for Tumor Lineage Classification from H&E Whole-Slide Images](https://arxiv.org/abs/2612.08239v1)** | 2026-12-04 | <details><summary>12 pa...</summary><p>12 pages, 3 figures, SPIE Medical Imaging Conference Proceedings</p></details> |
 | **[Language-driven quantification of tumor-infiltrating lymphocytes in breast cancer whole-slide images](https://arxiv.org/abs/2612.07604v1)** | 2026-12-04 |  |
 | **[Biomedical Self-Supervised Learning using Sequential and Action-Conditioned Prediction: A Proof of Concept in Histopathology](https://arxiv.org/abs/2612.05651v1)** | 2026-12-03 | <details><summary>16 pa...</summary><p>16 pages, 4 figures, 2 tables. This version differs from the published proceedings paper only in layout and the added corresponding-author contact. Code is available at https://github.com/lischilpp/seq-jepa-dense</p></details> |
 | **[Learning Along the Way: Student-State Supervision for Interactive Gigapixel Pathology Image Reasoning](https://arxiv.org/abs/2612.05599v1)** | 2026-12-03 |  |
@@ -46,17 +51,17 @@ labels: documentation
 | **[Benchmarking Vision-Language Models for Automated Pathology Diagnosis and Report Generation](https://arxiv.org/abs/2609.00866v2)** | 2026-11-26 |  |
 | **[Cross-Scale Latent Predictive Pretraining for Whole-Slide Images](https://arxiv.org/abs/2611.35136v1)** | 2026-11-25 | 31 pages |
 | **[Rank Before You Encode: Reading a Few Percent of a Whole-Slide Image](https://arxiv.org/abs/2611.34523v1)** | 2026-11-25 | CVPR 2027 submission |
-| **[BayesPath: Reliability-Aware Bayesian Reasoning for Whole-Slide Pathology Agents](https://arxiv.org/abs/2611.33935v1)** | 2026-11-25 |  |
-| **[Towards progressive whole-slide image analysis with multi-scale pyramidal network, a pathologist inspired approach](https://arxiv.org/abs/2602.01951v3)** | 2026-11-24 |  |
-| **[DARE: Dual-Level Adversarial Learning with Domain-Aware Regularization for Whole Slide Image Classification](https://arxiv.org/abs/2611.30589v1)** | 2026-11-23 | <details><summary>Accep...</summary><p>Accepted at NeurIPS 2026. 22 pages, 7 figures, including the appendix</p></details> |
-| **[A Search Worth a Billion Pixels: Explaining Gigapixel Classifiers](https://arxiv.org/abs/2611.30578v1)** | 2026-11-23 |  |
-| **[PathStream: Towards Streaming Diagnostic Copilots for Whole-Slide Pathology](https://arxiv.org/abs/2611.30167v1)** | 2026-11-23 |  |
 
 ## pathology
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[The atypia dilemma: where attention-based classifiers on pathology foundation models fail on atypical breast lesions](https://arxiv.org/abs/2611.19630v2)** | 2026-12-07 | <details><summary>26 pa...</summary><p>26 pages, 6 figures, 2 tables; Online Resource 1 (21 pages) included. v2: revised text and figures</p></details> |
+| **[Do Pathology Foundation Models Survive the Smartphone? A Paired Evaluation of Nine Encoders on Microscope-Eyepiece Photographs](https://arxiv.org/abs/2612.10541v1)** | 2026-12-07 | <details><summary>12 pa...</summary><p>12 pages, 3 figures, 4 tables. Code and results: https://github.com/drhasnatzafar/plism-smartphone-fm</p></details> |
+| **[Stain and shift monitoring in digital pathology AI: can a monitor tell when changes harm diagnostic accuracy? A pre-registered five-hospital study](https://arxiv.org/abs/2612.08458v1)** | 2026-12-05 | <details><summary>24 pa...</summary><p>24 pages, 3 figures, 6 tables. Analysis plan pre-registered as commit 927e44b of github.com/athakur569/stainrob-benchmark</p></details> |
+| **[Accuracy on imbalanced whole-slide image benchmarks overstates the diagnostic ability of pathology vision-language models](https://arxiv.org/abs/2612.08448v1)** | 2026-12-05 |  |
 | **[PathoVERA: Learning and Using Visual Evidence for Generalizable Pathology Reasoning](https://arxiv.org/abs/2612.07869v1)** | 2026-12-04 |  |
 | **[Learning to See Locally and Align Clinically with Pathology Semantics for Radiology Report Generation](https://arxiv.org/abs/2608.00279v2)** | 2026-12-04 |  |
+| **[Generative AI Synthesizes Pathology-Preserving Cerebral Angiography Sequences for Downstream Clinical Applications](https://arxiv.org/abs/2612.08180v1)** | 2026-12-04 |  |
 | **[Search Pathology Diagnosis for Automated Discovery](https://arxiv.org/abs/2612.05687v1)** | 2026-12-03 | <details><summary>Accep...</summary><p>Accepted at three NeurIPS 2026 workshops: Managing Agents that Manage Agents (oral), Interpreting Agent Behavior, and New in Machine Learning. Code: https://github.com/adsinspector</p></details> |
 | **[Non-small cell lung cancer segmentation in computational pathology based on rule-based synthetic training data](https://arxiv.org/abs/2612.05295v1)** | 2026-12-03 |  |
 | **[Towards Trustworthy Biological Alignment in TabPFN-Probed Pathology Foundation Models](https://arxiv.org/abs/2609.29523v2)** | 2026-12-01 | <details><summary>Accep...</summary><p>Accepted as a short paper at the CVPath Workshop, WACV 2027 (workshop title: Decodability Under Control: A Training-Free Audit of Molecular Signal in Pathology Foundation Models). Originated as a class project in ME 592 at Iowa State University. Project page: https://histopathology-eval.github.io/</p></details> |
@@ -70,15 +75,12 @@ labels: documentation
 | **[PathStream: Towards Streaming Diagnostic Copilots for Whole-Slide Pathology](https://arxiv.org/abs/2611.30167v1)** | 2026-11-23 |  |
 | **[CLASP: Deciding Structure and Claims Before Decoding for Whole-Slide Pathology Report Generation](https://arxiv.org/abs/2611.28576v1)** | 2026-11-21 |  |
 | **[Interpretable Tissue Architecture Complements Pathology Foundation Models](https://arxiv.org/abs/2611.27881v1)** | 2026-11-20 | <details><summary>21 pa...</summary><p>21 pages, 4 figures, 5 tables. Submitted to Biomedical Signal Processing and Control</p></details> |
-| **[Quality-Control Policies Shape Model Behaviour in Computational Pathology](https://arxiv.org/abs/2611.28179v1)** | 2026-11-20 | <details><summary>50 pa...</summary><p>50 pages, 7 main figures, 22 supplementary figures, 1 table; includes supplementary methods and results, and 5 ancillary data files</p></details> |
-| **[One state, many questions: Opsis gives a frontier model typed eyes for pathology](https://arxiv.org/abs/2611.27102v1)** | 2026-11-20 | <details><summary>28 pa...</summary><p>28 pages, 10 figures, 12 tables. Code and data: https://github.com/gezhixuan/opsis</p></details> |
-| **[LoC-Path: Learning to Compress for Pathology Multimodal Large Language Models](https://arxiv.org/abs/2512.05391v4)** | 2026-11-19 | <details><summary>Accep...</summary><p>Accepted to WACV 2027. Code: https://github.com/WinstonHuTiger/loc_path</p></details> |
-| **[Uncovering the Invisible in Routine Radiology: Cross-Modal Detection of MRI-Verified Soft-Tissue Pathologies from CBCT via Physics-Guided 3D Self-Supervised Learning](https://arxiv.org/abs/2611.23042v1)** | 2026-11-17 |  |
-| **[SlideJev: Order-Stable and Tissue-Grounded Jev Decisions for Whole-Slide Pathology](https://arxiv.org/abs/2611.22879v1)** | 2026-11-17 | <details><summary>10 pa...</summary><p>10 pages, 6 figures, 3 tables</p></details> |
 
 ## Multiple Instance Learning
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Trigger-Blind Collision Identification from Routine Vehicle Telematics Using Kinematic and Post-Trip Evidence](https://arxiv.org/abs/2612.10073v1)** | 2026-12-06 | <details><summary>10 pa...</summary><p>10 pages, 8 figures; 8-page supplementary material (ancillary file)</p></details> |
+| **[DNA Methylation-Component Regression for Tumor Lineage Classification from H&E Whole-Slide Images](https://arxiv.org/abs/2612.08239v1)** | 2026-12-04 | <details><summary>12 pa...</summary><p>12 pages, 3 figures, SPIE Medical Imaging Conference Proceedings</p></details> |
 | **[VLPolypSeg: Video-Level Weakly Supervised Polyp Segmentation in Colonoscopy Videos](https://arxiv.org/abs/2612.07183v1)** | 2026-12-04 |  |
 | **[Non-small cell lung cancer segmentation in computational pathology based on rule-based synthetic training data](https://arxiv.org/abs/2612.05295v1)** | 2026-12-03 |  |
 | **[Max-pooling Network Revisited: Analyzing the Role of Semantic Probability in Multiple Instance Learning for Hallucination Detection](https://arxiv.org/abs/2605.08863v4)** | 2026-11-30 |  |
@@ -97,8 +99,6 @@ labels: documentation
 | **[Interpretable Tissue Architecture Complements Pathology Foundation Models](https://arxiv.org/abs/2611.27881v1)** | 2026-11-20 | <details><summary>21 pa...</summary><p>21 pages, 4 figures, 5 tables. Submitted to Biomedical Signal Processing and Control</p></details> |
 | **[Quality-Control Policies Shape Model Behaviour in Computational Pathology](https://arxiv.org/abs/2611.28179v1)** | 2026-11-20 | <details><summary>50 pa...</summary><p>50 pages, 7 main figures, 22 supplementary figures, 1 table; includes supplementary methods and results, and 5 ancillary data files</p></details> |
 | **[EviSlide-MIL: Multi-Query Pooling and Shared Prediction for Class-Incremental Whole-Slide Image Classification](https://arxiv.org/abs/2611.23212v2)** | 2026-11-19 |  |
-| **[Multi-institutional grading of Barrett's esophagus dysplasia without stain normalization using a pathology foundation model and multiple instance learning](https://arxiv.org/abs/2611.26562v1)** | 2026-11-19 |  |
-| **[Component-Adaptive and Lesion-Level Supervision for Improved Small Structure Segmentation in Brain MRI](https://arxiv.org/abs/2604.08015v5)** | 2026-11-18 | <details><summary>v05: ...</summary><p>v05: This version added results for baselines with CC-DiceCE loss</p></details> |
 
 ## pathology reports
 | **Title** | **Date** | **Comment** |
