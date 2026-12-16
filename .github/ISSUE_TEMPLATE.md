@@ -1,5 +1,5 @@
 ---
-title: Latest 20 Papers - December 15, 2026
+title: Latest 20 Papers - December 16, 2026
 labels: documentation
 ---
 **Please check the [Github](https://github.com/zezhishao/MTS_Daily_ArXiv) page for a better reading experience and more papers.**
@@ -7,6 +7,8 @@ labels: documentation
 ## whole slide image
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Semantic-Aware Subgraph State Space Model for WSI Classification in Histopathology](https://arxiv.org/abs/2609.03689v2)** | 2026-12-14 |  |
+| **[HistoGym: A Reinforcement Learning Environment for Histopathological Image Analysis](https://arxiv.org/abs/2408.08847v2)** | 2026-12-14 | <details><summary>Super...</summary><p>Superseded by HistoGym 2.0 (arXiv:2612.18471). The experimental results in Tables 1-2 could not be reproduced because of a tile-geometry error and should no longer be used</p></details> |
 | **[Ixtli: Thumbnail-Guided Tile Selection for Efficient Whole-Slide Image Classification](https://arxiv.org/abs/2612.19332v1)** | 2026-12-11 | <details><summary>Submi...</summary><p>Submitted to MIDL 2027</p></details> |
 | **[Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification](https://arxiv.org/abs/2612.18876v1)** | 2026-12-11 | <details><summary>Accep...</summary><p>Accepted as a short paper at IEEE BIBM 2026</p></details> |
 | **[AI-based classification and prioritization of melanocytic skin lesions from histopathology images](https://arxiv.org/abs/2612.19220v1)** | 2026-12-11 | <details><summary>22 ma...</summary><p>22 manuscript pages, 16 supplementary pages, 4 manuscript figures, 11 supplementary figures</p></details> |
@@ -25,12 +27,12 @@ labels: documentation
 | **[DUET: A Dual Horizon Pipeline for Uncertainty-Aware Tumor Segmentation](https://arxiv.org/abs/2612.02849v1)** | 2026-12-01 | <details><summary>18 pa...</summary><p>18 pages including supplementary material, 5 figures, 9 tables. Code: https://github.com/TMC-ComputationalPathology/DUET-TumorSeg</p></details> |
 | **[DCMIL: Progressive Representation Learning of Whole Slide Images for Cancer Prognosis Analysis](https://arxiv.org/abs/2510.14403v3)** | 2026-12-01 |  |
 | **[BlurQuery: Blur in Physical Pixels as an Acquisition Test for Vision Models](https://arxiv.org/abs/2612.00451v1)** | 2026-11-30 |  |
-| **[SCOUT: Spending a Foundation Model Where Tissue Detection Fails](https://arxiv.org/abs/2611.24366v2)** | 2026-11-30 | <details><summary>28 pa...</summary><p>28 pages, 3 figures, 4 tables; supplementary material included. Code: https://github.com/CosmoIknosLab/scout-tissue-detection</p></details> |
-| **[PEAR-MIL: Prototype Evidence Aggregation and Retrieval Multi-Instance Learning for Whole Slide Image Classification](https://arxiv.org/abs/2611.40601v1)** | 2026-11-30 |  |
 
 ## whole slide images
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Semantic-Aware Subgraph State Space Model for WSI Classification in Histopathology](https://arxiv.org/abs/2609.03689v2)** | 2026-12-14 |  |
+| **[HistoGym: A Reinforcement Learning Environment for Histopathological Image Analysis](https://arxiv.org/abs/2408.08847v2)** | 2026-12-14 | <details><summary>Super...</summary><p>Superseded by HistoGym 2.0 (arXiv:2612.18471). The experimental results in Tables 1-2 could not be reproduced because of a tile-geometry error and should no longer be used</p></details> |
 | **[Ixtli: Thumbnail-Guided Tile Selection for Efficient Whole-Slide Image Classification](https://arxiv.org/abs/2612.19332v1)** | 2026-12-11 | <details><summary>Submi...</summary><p>Submitted to MIDL 2027</p></details> |
 | **[Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification](https://arxiv.org/abs/2612.18876v1)** | 2026-12-11 | <details><summary>Accep...</summary><p>Accepted as a short paper at IEEE BIBM 2026</p></details> |
 | **[AI-based classification and prioritization of melanocytic skin lesions from histopathology images](https://arxiv.org/abs/2612.19220v1)** | 2026-12-11 | <details><summary>22 ma...</summary><p>22 manuscript pages, 16 supplementary pages, 4 manuscript figures, 11 supplementary figures</p></details> |
@@ -49,8 +51,6 @@ labels: documentation
 | **[DUET: A Dual Horizon Pipeline for Uncertainty-Aware Tumor Segmentation](https://arxiv.org/abs/2612.02849v1)** | 2026-12-01 | <details><summary>18 pa...</summary><p>18 pages including supplementary material, 5 figures, 9 tables. Code: https://github.com/TMC-ComputationalPathology/DUET-TumorSeg</p></details> |
 | **[DCMIL: Progressive Representation Learning of Whole Slide Images for Cancer Prognosis Analysis](https://arxiv.org/abs/2510.14403v3)** | 2026-12-01 |  |
 | **[BlurQuery: Blur in Physical Pixels as an Acquisition Test for Vision Models](https://arxiv.org/abs/2612.00451v1)** | 2026-11-30 |  |
-| **[SCOUT: Spending a Foundation Model Where Tissue Detection Fails](https://arxiv.org/abs/2611.24366v2)** | 2026-11-30 | <details><summary>28 pa...</summary><p>28 pages, 3 figures, 4 tables; supplementary material included. Code: https://github.com/CosmoIknosLab/scout-tissue-detection</p></details> |
-| **[PEAR-MIL: Prototype Evidence Aggregation and Retrieval Multi-Instance Learning for Whole Slide Image Classification](https://arxiv.org/abs/2611.40601v1)** | 2026-11-30 |  |
 
 ## pathology
 | **Title** | **Date** | **Comment** |
@@ -79,6 +79,11 @@ labels: documentation
 ## Multiple Instance Learning
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Weakly Supervised Detection of Motor Tics in Whole-Body Video Using Clip-Level Labels](https://arxiv.org/abs/2612.24135v1)** | 2026-12-15 |  |
+| **[From State Frames to Event Intervals: Anchor-Free 1D and 2D Heart Sound Localization with Partial-Span Auditing, Edge Trade-Offs, and Exploratory Systolic Murmur Probing](https://arxiv.org/abs/2612.24056v1)** | 2026-12-15 | <details><summary>20 pa...</summary><p>20 pages, 8 figures, 9 tables</p></details> |
+| **[VLAAD: Learning Collision-Aware Representations from Driving Failures for Closed-Loop Autonomous Driving](https://arxiv.org/abs/2603.25946v2)** | 2026-12-14 | <details><summary>24 pa...</summary><p>24 pages, 7 figures, including supplementary material. Substantially revised manuscript with updated methodology, expanded open-loop and closed-loop experiments, and an updated author list</p></details> |
+| **[What do scan-level labels buy? Measuring the gap to slice-level supervision in kidney tumour CT](https://arxiv.org/abs/2609.07178v2)** | 2026-12-14 | 19 pages, 3 figures |
+| **[Learning Robust Visual Grounding from Noisy Referring Expressions and Bounding Boxes](https://arxiv.org/abs/2612.21293v1)** | 2026-12-14 | 17 pages, 10 figures |
 | **[Free the Normal: Semantic Decoupled Multiple Instance Learning for Weakly Supervised Fine-Grained Video Anomaly Detection](https://arxiv.org/abs/2612.19737v1)** | 2026-12-12 | <details><summary>Accep...</summary><p>Accepted by AAAI 2027</p></details> |
 | **[Ixtli: Thumbnail-Guided Tile Selection for Efficient Whole-Slide Image Classification](https://arxiv.org/abs/2612.19332v1)** | 2026-12-11 | <details><summary>Submi...</summary><p>Submitted to MIDL 2027</p></details> |
 | **[Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification](https://arxiv.org/abs/2612.18876v1)** | 2026-12-11 | <details><summary>Accep...</summary><p>Accepted as a short paper at IEEE BIBM 2026</p></details> |
@@ -94,11 +99,6 @@ labels: documentation
 | **[Benchmarking Vision-Language Models for Automated Pathology Diagnosis and Report Generation](https://arxiv.org/abs/2609.00866v2)** | 2026-11-26 |  |
 | **[Towards progressive whole-slide image analysis with multi-scale pyramidal network, a pathologist inspired approach](https://arxiv.org/abs/2602.01951v3)** | 2026-11-24 |  |
 | **[Reliable and grounded reporting of any computed tomography scan with FORA](https://arxiv.org/abs/2611.32823v1)** | 2026-11-24 | <details><summary>58 pa...</summary><p>58 pages, 5 figures, 7 Extended Data figures, 17 Supplementary figures. Code and models: https://github.com/forithmus/FORA</p></details> |
-| **[Glioma IDH Classification via CVAE: Synthetic Augmentation, Generative Classification, and MIL for Raman Biopsies](https://arxiv.org/abs/2607.10196v2)** | 2026-11-24 |  |
-| **[PoRef-MIL: Plug-and-Play Posterior Refinement for Multiple Instance Learning in QSM-Based Brain Disease Classification](https://arxiv.org/abs/2611.19193v2)** | 2026-11-23 | 5figure, 6tables; |
-| **[More Is Never Less: Affordable Robustness to Additive Attacks via Monotone Multiple-Instance Learning](https://arxiv.org/abs/2611.28825v1)** | 2026-11-21 | <details><summary>19 Pa...</summary><p>19 Pages, 5 Figures, 7 Tables</p></details> |
-| **[JevNavAgent: A Single-Forward Visual Navigation Agent with Trajectory-Level RL for Gigapixel Pathology](https://arxiv.org/abs/2611.28766v1)** | 2026-11-21 |  |
-| **[When Local Semantics Disagree: Learning to Detect Fake News through Weakly Supervised Cross-Modal Reasoning](https://arxiv.org/abs/2611.28711v1)** | 2026-11-21 |  |
 
 ## pathology reports
 | **Title** | **Date** | **Comment** |
