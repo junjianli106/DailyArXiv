@@ -1,5 +1,5 @@
 ---
-title: Latest 20 Papers - December 16, 2026
+title: Latest 20 Papers - December 17, 2026
 labels: documentation
 ---
 **Please check the [Github](https://github.com/zezhishao/MTS_Daily_ArXiv) page for a better reading experience and more papers.**
@@ -7,6 +7,7 @@ labels: documentation
 ## whole slide image
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Thinking with Whole Slide Images: Learning to Reason through Interactive Exploration](https://arxiv.org/abs/2612.24837v1)** | 2026-12-15 | 31 pages, 9 figures |
 | **[Semantic-Aware Subgraph State Space Model for WSI Classification in Histopathology](https://arxiv.org/abs/2609.03689v2)** | 2026-12-14 |  |
 | **[HistoGym: A Reinforcement Learning Environment for Histopathological Image Analysis](https://arxiv.org/abs/2408.08847v2)** | 2026-12-14 | <details><summary>Super...</summary><p>Superseded by HistoGym 2.0 (arXiv:2612.18471). The experimental results in Tables 1-2 could not be reproduced because of a tile-geometry error and should no longer be used</p></details> |
 | **[Ixtli: Thumbnail-Guided Tile Selection for Efficient Whole-Slide Image Classification](https://arxiv.org/abs/2612.19332v1)** | 2026-12-11 | <details><summary>Submi...</summary><p>Submitted to MIDL 2027</p></details> |
@@ -26,11 +27,11 @@ labels: documentation
 | **[Learning Along the Way: Student-State Supervision for Interactive Gigapixel Pathology Image Reasoning](https://arxiv.org/abs/2612.05599v1)** | 2026-12-03 |  |
 | **[DUET: A Dual Horizon Pipeline for Uncertainty-Aware Tumor Segmentation](https://arxiv.org/abs/2612.02849v1)** | 2026-12-01 | <details><summary>18 pa...</summary><p>18 pages including supplementary material, 5 figures, 9 tables. Code: https://github.com/TMC-ComputationalPathology/DUET-TumorSeg</p></details> |
 | **[DCMIL: Progressive Representation Learning of Whole Slide Images for Cancer Prognosis Analysis](https://arxiv.org/abs/2510.14403v3)** | 2026-12-01 |  |
-| **[BlurQuery: Blur in Physical Pixels as an Acquisition Test for Vision Models](https://arxiv.org/abs/2612.00451v1)** | 2026-11-30 |  |
 
 ## whole slide images
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Thinking with Whole Slide Images: Learning to Reason through Interactive Exploration](https://arxiv.org/abs/2612.24837v1)** | 2026-12-15 | 31 pages, 9 figures |
 | **[Semantic-Aware Subgraph State Space Model for WSI Classification in Histopathology](https://arxiv.org/abs/2609.03689v2)** | 2026-12-14 |  |
 | **[HistoGym: A Reinforcement Learning Environment for Histopathological Image Analysis](https://arxiv.org/abs/2408.08847v2)** | 2026-12-14 | <details><summary>Super...</summary><p>Superseded by HistoGym 2.0 (arXiv:2612.18471). The experimental results in Tables 1-2 could not be reproduced because of a tile-geometry error and should no longer be used</p></details> |
 | **[Ixtli: Thumbnail-Guided Tile Selection for Efficient Whole-Slide Image Classification](https://arxiv.org/abs/2612.19332v1)** | 2026-12-11 | <details><summary>Submi...</summary><p>Submitted to MIDL 2027</p></details> |
@@ -50,7 +51,6 @@ labels: documentation
 | **[Learning Along the Way: Student-State Supervision for Interactive Gigapixel Pathology Image Reasoning](https://arxiv.org/abs/2612.05599v1)** | 2026-12-03 |  |
 | **[DUET: A Dual Horizon Pipeline for Uncertainty-Aware Tumor Segmentation](https://arxiv.org/abs/2612.02849v1)** | 2026-12-01 | <details><summary>18 pa...</summary><p>18 pages including supplementary material, 5 figures, 9 tables. Code: https://github.com/TMC-ComputationalPathology/DUET-TumorSeg</p></details> |
 | **[DCMIL: Progressive Representation Learning of Whole Slide Images for Cancer Prognosis Analysis](https://arxiv.org/abs/2510.14403v3)** | 2026-12-01 |  |
-| **[BlurQuery: Blur in Physical Pixels as an Acquisition Test for Vision Models](https://arxiv.org/abs/2612.00451v1)** | 2026-11-30 |  |
 
 ## pathology
 | **Title** | **Date** | **Comment** |
