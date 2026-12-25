@@ -1,5 +1,5 @@
 ---
-title: Latest 20 Papers - December 24, 2026
+title: Latest 20 Papers - December 25, 2026
 labels: documentation
 ---
 **Please check the [Github](https://github.com/zezhishao/MTS_Daily_ArXiv) page for a better reading experience and more papers.**
@@ -7,6 +7,9 @@ labels: documentation
 ## whole slide image
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Gromov-Wasserstein Geometric Flow for Whole Slide Image Prognosis Prediction](https://arxiv.org/abs/2612.40915v1)** | 2026-12-24 |  |
+| **[AI-based characterization of lymphoid structures and tumor microenvironment reveals lower mature tertiary lymphoid structures, lymph-node follicles, and plasma cells in neoadjuvant-treated than in therapy-naive lung squamous cell carcinoma](https://arxiv.org/abs/2611.12855v2)** | 2026-12-24 |  |
+| **[Towards Image-Oriented Supervision via Gene Expression Deconvolution](https://arxiv.org/abs/2612.40632v1)** | 2026-12-24 | <details><summary>5 pag...</summary><p>5 pages, 2 figures. Preprint, under review at IEEE ISBI 2027</p></details> |
 | **[Towards Accurate and Lightweight Peripheral Neuroblastic Tumor Diagnosis via Contrastive Multi-scale Pathological Image Analysis](https://arxiv.org/abs/2504.13754v5)** | 2026-12-23 | 19pages, 13 figures |
 | **[Multimodal Feature Prototype Learning for Interpretable and Discriminative Cancer Survival Prediction](https://arxiv.org/abs/2510.06113v3)** | 2026-12-23 | 12 pages, 8 figures |
 | **[Radiology-Pathology Fusion for Multi-Task Glioma Characterization](https://arxiv.org/abs/2612.39023v1)** | 2026-12-23 | <details><summary>9 pag...</summary><p>9 pages, 1 figure, 2 tables</p></details> |
@@ -24,13 +27,13 @@ labels: documentation
 | **[Beyond Pixels: Hierarchical Prototype Reasoning for Efficient Few-Shot Whole-Slide Segmentation](https://arxiv.org/abs/2612.28313v1)** | 2026-12-17 | <details><summary>The p...</summary><p>The paper has been accepted by AAAI 2027</p></details> |
 | **[Interpretable Multimodal Cancer Prototyping with Whole Slide Images and Incompletely Paired Genomics](https://arxiv.org/abs/2511.21937v2)** | 2026-12-17 |  |
 | **[Hierarchical Cross-Modal Distillation for Cancer Survival Prediction from Whole Slide Images](https://arxiv.org/abs/2612.26724v1)** | 2026-12-16 | <details><summary>10 pa...</summary><p>10 pages, 4 figures, 2 tables</p></details> |
-| **[A Self-Supervised Foundation Model for Cellular Morphology in Computational Pathology](https://arxiv.org/abs/2612.26689v1)** | 2026-12-16 | <details><summary>10 pa...</summary><p>10 pages, 4 figures, 3 tables</p></details> |
-| **[Detect and Mask: A Model-Agnostic Pipeline for Artifact Robustness in H&E Whole-Slide Images](https://arxiv.org/abs/2612.25650v1)** | 2026-12-15 |  |
-| **[Thinking with Whole Slide Images: Learning to Reason through Interactive Exploration](https://arxiv.org/abs/2612.24837v1)** | 2026-12-15 | 31 pages, 9 figures |
 
 ## whole slide images
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Gromov-Wasserstein Geometric Flow for Whole Slide Image Prognosis Prediction](https://arxiv.org/abs/2612.40915v1)** | 2026-12-24 |  |
+| **[AI-based characterization of lymphoid structures and tumor microenvironment reveals lower mature tertiary lymphoid structures, lymph-node follicles, and plasma cells in neoadjuvant-treated than in therapy-naive lung squamous cell carcinoma](https://arxiv.org/abs/2611.12855v2)** | 2026-12-24 |  |
+| **[Towards Image-Oriented Supervision via Gene Expression Deconvolution](https://arxiv.org/abs/2612.40632v1)** | 2026-12-24 | <details><summary>5 pag...</summary><p>5 pages, 2 figures. Preprint, under review at IEEE ISBI 2027</p></details> |
 | **[Towards Accurate and Lightweight Peripheral Neuroblastic Tumor Diagnosis via Contrastive Multi-scale Pathological Image Analysis](https://arxiv.org/abs/2504.13754v5)** | 2026-12-23 | 19pages, 13 figures |
 | **[Multimodal Feature Prototype Learning for Interpretable and Discriminative Cancer Survival Prediction](https://arxiv.org/abs/2510.06113v3)** | 2026-12-23 | 12 pages, 8 figures |
 | **[Radiology-Pathology Fusion for Multi-Task Glioma Characterization](https://arxiv.org/abs/2612.39023v1)** | 2026-12-23 | <details><summary>9 pag...</summary><p>9 pages, 1 figure, 2 tables</p></details> |
@@ -48,9 +51,6 @@ labels: documentation
 | **[Beyond Pixels: Hierarchical Prototype Reasoning for Efficient Few-Shot Whole-Slide Segmentation](https://arxiv.org/abs/2612.28313v1)** | 2026-12-17 | <details><summary>The p...</summary><p>The paper has been accepted by AAAI 2027</p></details> |
 | **[Interpretable Multimodal Cancer Prototyping with Whole Slide Images and Incompletely Paired Genomics](https://arxiv.org/abs/2511.21937v2)** | 2026-12-17 |  |
 | **[Hierarchical Cross-Modal Distillation for Cancer Survival Prediction from Whole Slide Images](https://arxiv.org/abs/2612.26724v1)** | 2026-12-16 | <details><summary>10 pa...</summary><p>10 pages, 4 figures, 2 tables</p></details> |
-| **[A Self-Supervised Foundation Model for Cellular Morphology in Computational Pathology](https://arxiv.org/abs/2612.26689v1)** | 2026-12-16 | <details><summary>10 pa...</summary><p>10 pages, 4 figures, 3 tables</p></details> |
-| **[Detect and Mask: A Model-Agnostic Pipeline for Artifact Robustness in H&E Whole-Slide Images](https://arxiv.org/abs/2612.25650v1)** | 2026-12-15 |  |
-| **[Thinking with Whole Slide Images: Learning to Reason through Interactive Exploration](https://arxiv.org/abs/2612.24837v1)** | 2026-12-15 | 31 pages, 9 figures |
 
 ## pathology
 | **Title** | **Date** | **Comment** |
@@ -79,9 +79,12 @@ labels: documentation
 ## Multiple Instance Learning
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[H&E Meets IHC: A Registered Breast Cancer Dataset and Correspondence-Guided Multi-Stain Learning](https://arxiv.org/abs/2612.41145v1)** | 2026-12-24 |  |
+| **[Generative Co-Evolution: Rethinking Weakly-Supervised Video Highlight Detection in the MLLM Era](https://arxiv.org/abs/2612.33287v2)** | 2026-12-24 | <details><summary>This ...</summary><p>This work has been submitted to the IEEE for possible publication. Copyright may be transferred without notice, after which this version may no longer be accessible</p></details> |
+| **[Gromov-Wasserstein Geometric Flow for Whole Slide Image Prognosis Prediction](https://arxiv.org/abs/2612.40915v1)** | 2026-12-24 |  |
+| **[Certifying Multiple Instance Learning under Sparse Attention Score Perturbations](https://arxiv.org/abs/2612.40613v1)** | 2026-12-24 | <details><summary>51 pa...</summary><p>51 pages, 10 figures, including supplementary material</p></details> |
 | **[Modeling Whole-Slide Images as Dynamic Tumor Microenvironment Fields](https://arxiv.org/abs/2609.34451v2)** | 2026-12-22 | <details><summary>Accep...</summary><p>Accepted at NeurIPS 2026</p></details> |
 | **[From Which to When: Multiple Instance Learning for Temporal Localization in Time Series](https://arxiv.org/abs/2612.34242v1)** | 2026-12-21 | <details><summary>26 pa...</summary><p>26 pages, 10 figures, accepted to ICLR 2027</p></details> |
-| **[Generative Co-Evolution: Rethinking Weakly-Supervised Video Highlight Detection in the MLLM Era](https://arxiv.org/abs/2612.33287v1)** | 2026-12-20 |  |
 | **[Image Moments for Digital Pathology: Evaluating Tchebichef Moments as Robust Features for Breast Cancer Histopathology](https://arxiv.org/abs/2612.33166v1)** | 2026-12-20 | 31 pages, 6 figures |
 | **[DiagMIL: Uncertainty-Gated Coarse-to-Fine Multi-Resolution MIL for WSI Diagnosis](https://arxiv.org/abs/2612.33087v1)** | 2026-12-20 | <details><summary>Publi...</summary><p>Published in MICCAI 2026</p></details> |
 | **[RADAR-Fuse: Beyond Ensemble Consensus via Disagreement-Aware Fusion of Pathology Foundation Models](https://arxiv.org/abs/2612.32954v1)** | 2026-12-20 | <details><summary>12 pa...</summary><p>12 pages, 6 figures, 3 tables</p></details> |
@@ -96,9 +99,6 @@ labels: documentation
 | **[Ixtli: Thumbnail-Guided Tile Selection for Efficient Whole-Slide Image Classification](https://arxiv.org/abs/2612.19332v1)** | 2026-12-11 | <details><summary>Submi...</summary><p>Submitted to MIDL 2027</p></details> |
 | **[Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification](https://arxiv.org/abs/2612.18876v1)** | 2026-12-11 | <details><summary>Accep...</summary><p>Accepted as a short paper at IEEE BIBM 2026</p></details> |
 | **[From Point Estimates to Distributions: GMM Pooling for MIL in Preterm Birth Prediction](https://arxiv.org/abs/2606.23005v2)** | 2026-12-09 | MICCAI 2026 |
-| **[Trigger-Blind Collision Identification from Routine Vehicle Telematics Using Kinematic and Post-Trip Evidence](https://arxiv.org/abs/2612.10073v1)** | 2026-12-06 | <details><summary>10 pa...</summary><p>10 pages, 8 figures; 8-page supplementary material (ancillary file)</p></details> |
-| **[DNA Methylation-Component Regression for Tumor Lineage Classification from H&E Whole-Slide Images](https://arxiv.org/abs/2612.08239v1)** | 2026-12-04 | <details><summary>12 pa...</summary><p>12 pages, 3 figures, SPIE Medical Imaging Conference Proceedings</p></details> |
-| **[VLPolypSeg: Video-Level Weakly Supervised Polyp Segmentation in Colonoscopy Videos](https://arxiv.org/abs/2612.07183v1)** | 2026-12-04 |  |
 
 ## pathology reports
 | **Title** | **Date** | **Comment** |
