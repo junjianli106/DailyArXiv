@@ -7,6 +7,8 @@ labels: documentation
 ## whole slide image
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Glass Inside the Patch: Explaining and Reducing False Alarms of a Diffusion-Based Artifact Detector on Prostate Biopsies](https://arxiv.org/abs/2612.46827v1)** | 2026-12-29 | <details><summary>11 pa...</summary><p>11 pages, 3 figures, 1 table; supplementary material (5 pages) appended</p></details> |
+| **[Universal-to-Specific: Dynamic Knowledge-Guided Multiple Instance Learning for Few-Shot Whole Slide Image Classification](https://arxiv.org/abs/2612.45802v1)** | 2026-12-29 |  |
 | **[Bounding Regional Context in Multi-Scale Whole-Slide Classification](https://arxiv.org/abs/2612.45223v1)** | 2026-12-28 | 17 pages |
 | **[Robust prediction of colorectal cancer death from histopathology images using deep learning](https://arxiv.org/abs/2612.34526v2)** | 2026-12-24 | <details><summary>20 pa...</summary><p>20 pages, 4 figures, 1 table, 87 pages of supplementary materials and protocol</p></details> |
 | **[LEAF-Mamba: Feature Adaptation and Fusion for Whole Slide Image Analysis](https://arxiv.org/abs/2610.29746v2)** | 2026-12-24 | <details><summary>The a...</summary><p>The authors have identified an issue in the training strategy used in the experiments, which may affect the reliability of the reported performance metrics. The paper is therefore withdrawn pending a thorough re-evaluation of the experimental results</p></details> |
@@ -25,12 +27,12 @@ labels: documentation
 | **[Image Moments for Digital Pathology: Evaluating Tchebichef Moments as Robust Features for Breast Cancer Histopathology](https://arxiv.org/abs/2612.33166v1)** | 2026-12-20 | 31 pages, 6 figures |
 | **[CoFUSE-MIL: Consensus-Guided Multi-Foundation Model Fusion for Reliable Whole-Slide Classification](https://arxiv.org/abs/2612.37403v1)** | 2026-12-20 | 11 pages, 3 figures |
 | **[DiagMIL: Uncertainty-Gated Coarse-to-Fine Multi-Resolution MIL for WSI Diagnosis](https://arxiv.org/abs/2612.33087v1)** | 2026-12-20 | <details><summary>Publi...</summary><p>Published in MICCAI 2026</p></details> |
-| **[PathMambaVLM: Mamba-Driven Token Compression for Whole-Slide Pathology Vision-Language Models](https://arxiv.org/abs/2612.32705v1)** | 2026-12-20 |  |
-| **[LACONIC: Scaling Up Pathology Visual-Language Pretraining Data with Numerous Images and Limited Captions](https://arxiv.org/abs/2612.31818v1)** | 2026-12-19 |  |
 
 ## whole slide images
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Glass Inside the Patch: Explaining and Reducing False Alarms of a Diffusion-Based Artifact Detector on Prostate Biopsies](https://arxiv.org/abs/2612.46827v1)** | 2026-12-29 | <details><summary>11 pa...</summary><p>11 pages, 3 figures, 1 table; supplementary material (5 pages) appended</p></details> |
+| **[Universal-to-Specific: Dynamic Knowledge-Guided Multiple Instance Learning for Few-Shot Whole Slide Image Classification](https://arxiv.org/abs/2612.45802v1)** | 2026-12-29 |  |
 | **[Bounding Regional Context in Multi-Scale Whole-Slide Classification](https://arxiv.org/abs/2612.45223v1)** | 2026-12-28 | 17 pages |
 | **[Robust prediction of colorectal cancer death from histopathology images using deep learning](https://arxiv.org/abs/2612.34526v2)** | 2026-12-24 | <details><summary>20 pa...</summary><p>20 pages, 4 figures, 1 table, 87 pages of supplementary materials and protocol</p></details> |
 | **[LEAF-Mamba: Feature Adaptation and Fusion for Whole Slide Image Analysis](https://arxiv.org/abs/2610.29746v2)** | 2026-12-24 | <details><summary>The a...</summary><p>The authors have identified an issue in the training strategy used in the experiments, which may affect the reliability of the reported performance metrics. The paper is therefore withdrawn pending a thorough re-evaluation of the experimental results</p></details> |
@@ -49,12 +51,11 @@ labels: documentation
 | **[Image Moments for Digital Pathology: Evaluating Tchebichef Moments as Robust Features for Breast Cancer Histopathology](https://arxiv.org/abs/2612.33166v1)** | 2026-12-20 | 31 pages, 6 figures |
 | **[CoFUSE-MIL: Consensus-Guided Multi-Foundation Model Fusion for Reliable Whole-Slide Classification](https://arxiv.org/abs/2612.37403v1)** | 2026-12-20 | 11 pages, 3 figures |
 | **[DiagMIL: Uncertainty-Gated Coarse-to-Fine Multi-Resolution MIL for WSI Diagnosis](https://arxiv.org/abs/2612.33087v1)** | 2026-12-20 | <details><summary>Publi...</summary><p>Published in MICCAI 2026</p></details> |
-| **[PathMambaVLM: Mamba-Driven Token Compression for Whole-Slide Pathology Vision-Language Models](https://arxiv.org/abs/2612.32705v1)** | 2026-12-20 |  |
-| **[LACONIC: Scaling Up Pathology Visual-Language Pretraining Data with Numerous Images and Limited Captions](https://arxiv.org/abs/2612.31818v1)** | 2026-12-19 |  |
 
 ## pathology
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[CORA: Generalizable coronary artery disease assessment and risk stratification from coronary CT angiography using pathology-centric representation learning](https://arxiv.org/abs/2603.24847v3)** | 2026-12-28 | <details><summary>Code ...</summary><p>Code is available at: https://github.com/Advanced-AI-in-Medicine-and-Physics-Lab/CORA</p></details> |
 | **[OpenFuse: An Extensible, Zero-Retraining Framework for Pathology Foundation Model Fusion](https://arxiv.org/abs/2612.43182v1)** | 2026-12-27 |  |
 | **[Pathology-Oriented Unified Parameter-Efficient Fine-Tuning for Cataract Classification](https://arxiv.org/abs/2612.41752v1)** | 2026-12-25 | <details><summary>Accep...</summary><p>Accepted for publication in IEEE Journal of Biomedical and Health Informatics (JBHI)</p></details> |
 | **[Trust, but Countersign: Building the Laboratory Around Pathology Agents](https://arxiv.org/abs/2612.37636v2)** | 2026-12-24 | <details><summary>16 pa...</summary><p>16 pages, 4 figures, 4 tables. Updated main text and removed appendices. Project page and video available at https://countersign-lab.silly-hake-1405.chatgpt.site/</p></details> |
@@ -74,17 +75,17 @@ labels: documentation
 | **[A Concept-Based Interpretability Benchmark for Pathology Foundation Models](https://arxiv.org/abs/2612.32435v1)** | 2026-12-19 |  |
 | **[LACONIC: Scaling Up Pathology Visual-Language Pretraining Data with Numerous Images and Limited Captions](https://arxiv.org/abs/2612.31818v1)** | 2026-12-19 |  |
 | **[Pivot: Pathology Vision Ontology Text Alignment](https://arxiv.org/abs/2612.31811v1)** | 2026-12-19 |  |
-| **[When Good Classification Is Not Enough: Evaluating Calibration and Predictive Reliability of Frozen Pathology Foundation-Model Features Under Cohort Shift for ILC vs IDC Classification](https://arxiv.org/abs/2612.31431v1)** | 2026-12-18 | <details><summary>In re...</summary><p>In review at Medical Imaging with Deep Learning 2027. https://2027.midl.io/</p></details> |
 
 ## Multiple Instance Learning
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Certifying Multiple Instance Learning under Sparse Attention Score Perturbations](https://arxiv.org/abs/2612.40613v2)** | 2026-12-29 | <details><summary>66 pa...</summary><p>66 pages, 13 figures, including supplementary material</p></details> |
+| **[Universal-to-Specific: Dynamic Knowledge-Guided Multiple Instance Learning for Few-Shot Whole Slide Image Classification](https://arxiv.org/abs/2612.45802v1)** | 2026-12-29 |  |
 | **[Bounding Regional Context in Multi-Scale Whole-Slide Classification](https://arxiv.org/abs/2612.45223v1)** | 2026-12-28 | 17 pages |
 | **[LEAF-Mamba: Feature Adaptation and Fusion for Whole Slide Image Analysis](https://arxiv.org/abs/2610.29746v2)** | 2026-12-24 | <details><summary>The a...</summary><p>The authors have identified an issue in the training strategy used in the experiments, which may affect the reliability of the reported performance metrics. The paper is therefore withdrawn pending a thorough re-evaluation of the experimental results</p></details> |
 | **[H&E Meets IHC: A Registered Breast Cancer Dataset and Correspondence-Guided Multi-Stain Learning](https://arxiv.org/abs/2612.41145v1)** | 2026-12-24 |  |
 | **[Generative Co-Evolution: Rethinking Weakly-Supervised Video Highlight Detection in the MLLM Era](https://arxiv.org/abs/2612.33287v2)** | 2026-12-24 | <details><summary>This ...</summary><p>This work has been submitted to the IEEE for possible publication. Copyright may be transferred without notice, after which this version may no longer be accessible</p></details> |
 | **[Gromov-Wasserstein Geometric Flow for Whole Slide Image Prognosis Prediction](https://arxiv.org/abs/2612.40915v1)** | 2026-12-24 |  |
-| **[Certifying Multiple Instance Learning under Sparse Attention Score Perturbations](https://arxiv.org/abs/2612.40613v1)** | 2026-12-24 | <details><summary>51 pa...</summary><p>51 pages, 10 figures, including supplementary material</p></details> |
 | **[Modeling Whole-Slide Images as Dynamic Tumor Microenvironment Fields](https://arxiv.org/abs/2609.34451v2)** | 2026-12-22 | <details><summary>Accep...</summary><p>Accepted at NeurIPS 2026</p></details> |
 | **[From Which to When: Multiple Instance Learning for Temporal Localization in Time Series](https://arxiv.org/abs/2612.34242v1)** | 2026-12-21 | <details><summary>26 pa...</summary><p>26 pages, 10 figures, accepted to ICLR 2027</p></details> |
 | **[Image Moments for Digital Pathology: Evaluating Tchebichef Moments as Robust Features for Breast Cancer Histopathology](https://arxiv.org/abs/2612.33166v1)** | 2026-12-20 | 31 pages, 6 figures |
@@ -98,11 +99,11 @@ labels: documentation
 | **[What do scan-level labels buy? Measuring the gap to slice-level supervision in kidney tumour CT](https://arxiv.org/abs/2609.07178v2)** | 2026-12-14 | 19 pages, 3 figures |
 | **[Learning Robust Visual Grounding from Noisy Referring Expressions and Bounding Boxes](https://arxiv.org/abs/2612.21293v1)** | 2026-12-14 | 17 pages, 10 figures |
 | **[Free the Normal: Semantic Decoupled Multiple Instance Learning for Weakly Supervised Fine-Grained Video Anomaly Detection](https://arxiv.org/abs/2612.19737v1)** | 2026-12-12 | <details><summary>Accep...</summary><p>Accepted by AAAI 2027</p></details> |
-| **[Ixtli: Thumbnail-Guided Tile Selection for Efficient Whole-Slide Image Classification](https://arxiv.org/abs/2612.19332v1)** | 2026-12-11 | <details><summary>Submi...</summary><p>Submitted to MIDL 2027</p></details> |
 
 ## pathology reports
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging](https://arxiv.org/abs/2612.45919v1)** | 2026-12-29 | <details><summary>38 pa...</summary><p>38 pages, 13 figures, submitted to IEEE Journal of Biomedical and Health Informatics</p></details> |
 | **[Learning Cancer Treatment Decisions from Scans and Records with AlphaCura](https://arxiv.org/abs/2612.43758v1)** | 2026-12-24 |  |
 | **[PathGrow: Learning from Report Errors for Whole-Slide Pathology Reporting](https://arxiv.org/abs/2612.35774v1)** | 2026-12-21 | <details><summary>18 pa...</summary><p>18 pages, including supplementary material</p></details> |
 | **[Paired Uterine Whole-Slide Images and Pathology Reports for Multimodal Computational Pathology](https://arxiv.org/abs/2607.04020v3)** | 2026-12-21 |  |
@@ -122,7 +123,6 @@ labels: documentation
 | **[Semantic Context-aware mOdality fUsion Transformer (SCOUT): A Context-Aware Multimodal Transformer for Concept-Grounded Pathology Report Generation](https://arxiv.org/abs/2605.01144v2)** | 2026-09-04 |  |
 | **[An end-to-end-trained vision-language model for native-language prostate pathology report generation](https://arxiv.org/abs/2608.23143v1)** | 2026-08-24 |  |
 | **[Decomposing Whole Slide Image Report Generation with Graph-Constrained Multiple Instance Learning Workflows](https://arxiv.org/abs/2608.15353v1)** | 2026-08-15 | <details><summary>Accep...</summary><p>Accepted at the MICCAI 2026 REG Challenge</p></details> |
-| **[Simple Token-Efficient Vision-Language Model for Case-level Pathology Synoptic Report Generation](https://arxiv.org/abs/2605.30716v2)** | 2026-08-07 | <details><summary>DeLTA...</summary><p>DeLTA 2026 Conference Best Paper Award</p></details> |
 
 ## Pathology Report Generation
 | **Title** | **Date** | **Comment** |
