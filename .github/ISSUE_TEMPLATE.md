@@ -1,5 +1,5 @@
 ---
-title: Latest 20 Papers - December 31, 2026
+title: Latest 20 Papers - January 01, 2027
 labels: documentation
 ---
 **Please check the [Github](https://github.com/zezhishao/MTS_Daily_ArXiv) page for a better reading experience and more papers.**
@@ -55,6 +55,8 @@ labels: documentation
 ## pathology
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[PAINT: Pathology-Aware Integrated Next-Scale Transformation for Virtual Immunohistochemistry](https://arxiv.org/abs/2601.16024v3)** | 2026-12-30 | <details><summary>v2: A...</summary><p>v2: Added experiments, expanded statistical analysis, blinded reader assessment, and updated author list. v3: Corrected one numerical value in the experimental results and added an illustrative example</p></details> |
+| **[A Versatile Pathology Co-pilot via Reasoning Enhanced Multimodal Large Language Model](https://arxiv.org/abs/2507.17303v3)** | 2026-12-30 |  |
 | **[CORA: Generalizable coronary artery disease assessment and risk stratification from coronary CT angiography using pathology-centric representation learning](https://arxiv.org/abs/2603.24847v3)** | 2026-12-28 | <details><summary>Code ...</summary><p>Code is available at: https://github.com/Advanced-AI-in-Medicine-and-Physics-Lab/CORA</p></details> |
 | **[OpenFuse: An Extensible, Zero-Retraining Framework for Pathology Foundation Model Fusion](https://arxiv.org/abs/2612.43182v1)** | 2026-12-27 |  |
 | **[Pathology-Oriented Unified Parameter-Efficient Fine-Tuning for Cataract Classification](https://arxiv.org/abs/2612.41752v1)** | 2026-12-25 | <details><summary>Accep...</summary><p>Accepted for publication in IEEE Journal of Biomedical and Health Informatics (JBHI)</p></details> |
@@ -65,7 +67,6 @@ labels: documentation
 | **[Benchmark accuracy conceals visual and textual vulnerabilities in vision-language models for pathology](https://arxiv.org/abs/2612.36374v1)** | 2026-12-22 |  |
 | **[PathGrow: Learning from Report Errors for Whole-Slide Pathology Reporting](https://arxiv.org/abs/2612.35774v1)** | 2026-12-21 | <details><summary>18 pa...</summary><p>18 pages, including supplementary material</p></details> |
 | **[Mitigating Gradient Pathology in PINNs through Aligned Constraint](https://arxiv.org/abs/2605.25001v3)** | 2026-12-21 | <details><summary>Accep...</summary><p>Accepted by ICML 2026</p></details> |
-| **[PAINT: Pathology-Aware Integrated Next-Scale Transformation for Virtual Immunohistochemistry](https://arxiv.org/abs/2601.16024v2)** | 2026-12-21 | <details><summary>Revis...</summary><p>Revised manuscript with additional experiments, extended statistical analysis, blinded reader assessment, and an updated author list</p></details> |
 | **[BridgeJEV: Decoupling Causal Bias and Bridging Pathology Vision for Unified Histopathology Classification](https://arxiv.org/abs/2612.34670v1)** | 2026-12-21 |  |
 | **[Paired Uterine Whole-Slide Images and Pathology Reports for Multimodal Computational Pathology](https://arxiv.org/abs/2607.04020v3)** | 2026-12-21 |  |
 | **[Image Moments for Digital Pathology: Evaluating Tchebichef Moments as Robust Features for Breast Cancer Histopathology](https://arxiv.org/abs/2612.33166v1)** | 2026-12-20 | 31 pages, 6 figures |
@@ -74,7 +75,6 @@ labels: documentation
 | **[PathMambaVLM: Mamba-Driven Token Compression for Whole-Slide Pathology Vision-Language Models](https://arxiv.org/abs/2612.32705v1)** | 2026-12-20 |  |
 | **[A Concept-Based Interpretability Benchmark for Pathology Foundation Models](https://arxiv.org/abs/2612.32435v1)** | 2026-12-19 |  |
 | **[LACONIC: Scaling Up Pathology Visual-Language Pretraining Data with Numerous Images and Limited Captions](https://arxiv.org/abs/2612.31818v1)** | 2026-12-19 |  |
-| **[Pivot: Pathology Vision Ontology Text Alignment](https://arxiv.org/abs/2612.31811v1)** | 2026-12-19 |  |
 
 ## Multiple Instance Learning
 | **Title** | **Date** | **Comment** |
@@ -103,7 +103,7 @@ labels: documentation
 ## pathology reports
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging](https://arxiv.org/abs/2612.45919v1)** | 2026-12-29 | <details><summary>38 pa...</summary><p>38 pages, 13 figures, submitted to IEEE Journal of Biomedical and Health Informatics</p></details> |
+| **[Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging](https://arxiv.org/abs/2612.45919v2)** | 2026-12-30 | 38 pages, 13 figures |
 | **[Learning Cancer Treatment Decisions from Scans and Records with AlphaCura](https://arxiv.org/abs/2612.43758v1)** | 2026-12-24 |  |
 | **[PathGrow: Learning from Report Errors for Whole-Slide Pathology Reporting](https://arxiv.org/abs/2612.35774v1)** | 2026-12-21 | <details><summary>18 pa...</summary><p>18 pages, including supplementary material</p></details> |
 | **[Paired Uterine Whole-Slide Images and Pathology Reports for Multimodal Computational Pathology](https://arxiv.org/abs/2607.04020v3)** | 2026-12-21 |  |
